@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<annotation_files Time="Sat Oct 10 00:01:42 2026" Simulator="hpeesofsim" Version="1.0">
+ <File name="annotation_1.xml">
+  <Controller name="X1.HB1">
+   <P>X1.X5.imag_indexs11: 2.7891394481162279e-01</P>
+   <P>X1.X5.real_indexs11: -7.3764536818930337e-01</P>
+   <P>freq: 0.0000000000000000e+00</P>
+  </Controller>
+ </File>
+</annotation_files>
