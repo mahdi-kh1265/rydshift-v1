@@ -1,0 +1,84 @@
+; ADS Freescale Library Package Netlists
+;***************************************************************************************
+define NXP_MRF300N_FET2 ( _net100  _net200  source  thermal )
+parameters Gate_Periphery=254 Gate_Fingers=508 Selft=0 TNOM=298.15 TSNK=25 RTH=1.0e-5 CTH=1.0e-7 File="VHV6E_F223_500_90_plastic_v1.mdl"
+
+Options:Options1 TopologyCheck=yes ForceS_Params=yes ForceM_Params=yes \
+	MaxSpectralSize=512 V_RelTol=1e-6 V_AbsTol=1e-6 V I_RelTol=1e-6 I_AbsTol=1e-6 A \
+	GiveAllWarnings=yes MaxWarnings=10 SaveBranchCurrents=no OutputInternalNodes=no \
+	DC_ReadInitialGuess=no DC_WriteFinalSolution=no 
+
+F_sclfact = (Gate_Periphery/(5.0))
+NXP_NEW_CPG = if((4.500000e+002) <=0.0) then 0.001 else ((4.500000e+002)*F_sclfact) endif
+NXP_NEW_CPD = if((4.1500000e+002) <=0.0) then 0.001 else ((4.1500000e+002)*F_sclfact) endif
+NXP_NEW_CPGD = if((3.500000e+000) <=0.0) then 0.001 else ((3.500000e+000)*F_sclfact) endif
+NXP_NEW_LG = if((4.000000e+001) <=0.0) then 0.001 else ((4.000000e+001)/F_sclfact) endif
+NXP_NEW_LD = if((4.000000e+001) <=0.0) then 0.001 else ((4.000000e+001)/F_sclfact) endif
+NXP_NEW_LS = if((3.000000e+000) <=0.0) then 0.001 else ((3.000000e+000)/F_sclfact) endif
+NXP_NEW_LM = if((-6.000000e+000) =0.0) then 0.001 else ((-6.000000e+000)/F_sclfact) endif
+NXP_NEW_RG = if((9.000000e-001) <=0.0) then 0.001 else ((9.000000e-001)/F_sclfact) endif
+NXP_NEW_RD = if((5.300000e+000) <=0.0) then 0.001 else ((5.300000e+000)/F_sclfact) endif
+NXP_NEW_RS = if((1.800000e-001) <=0.0) then 0.001 else ((1.800000e-001)/F_sclfact) endif
+NXP_NEW_RGSH = if((5.000000e+001) <=0.0) then 0.001 else ((5.000000e+001)/F_sclfact) endif
+NXP_NEW_RDSH = if((5.000000e+001) <=0.0) then 0.001 else ((5.000000e+001)/F_sclfact) endif
+
+C:Cpg _net100 0 C=NXP_NEW_CPG fF
+R:Rgsh _net100 _net11 R=NXP_NEW_RGSH Ohms Noise=yes  
+L:L1 _net100 _net1 L=0.0 pH Noise=no  
+L:Lgate _net1 _net11 L=NXP_NEW_LG pH
+R:Rg _net11 _net10 R=NXP_NEW_RG Ohms Noise=yes
+; Standard FET2 model for MRF and AFT SPDK
+model FET2M1 FSLRFPK_FET2 ENCRFile=File
+"FET2M1":FSL1  _net10 _net21 _net30 thermal \
+  Periphery=Gate_Periphery mm NFING=Gate_Fingers Selft=Selft CTH=CTH RTH=RTH TSNK=TSNK TNOM=TNOM 
+L:Lsource _net30 _net300 L=NXP_NEW_LS pH
+R:Rsource _net300 source R=NXP_NEW_RS Ohms
+
+R:Rd _net21 _net22 R=NXP_NEW_RD Ohms Noise=yes
+L:Ldrain _net22 _net2 L=NXP_NEW_LD pH
+L:L2 _net200 _net2 L=0.0 pH Noise=no  
+R:Rdsh _net22 _net200 R=NXP_NEW_RDSH Ohms Noise=yes  
+C:Cpd _net200 0 C=NXP_NEW_CPD fF
+	
+C:Cpgd _net100 _net200 C=NXP_NEW_CPGD fF
+Mutual:Mutual1  K=0.0 M=NXP_NEW_LM pH Inductor1="L1" Inductor2="L2" 
+R:RTHERM thermal 0 R=500 MOhm
+end NXP_MRF300N_FET2
+;***************************************************************************************
+define NXP_MRF300A_Level1_Rev0_SPmodel_FET2 ( gate source drain thermal ) 
+parameters Selft=0 TNOM="" TSNK=""  RTH=""  CTH="" DataPath="NXP_MRF300N_Data\"
+Options:Options1 TopologyCheck=yes ForceS_Params=yes ForceM_Params=yes SaveBranchCurrents=no OutputInternalNodes=no 
+
+RTHD=1.0e-5
+NRTH = if(RTH=="") then RTHD*1 else RTH*1 endif
+CTHD=1.0e-7
+NCTH = if(CTH=="") then CTHD/1 else CTH/1 endif
+NTNOM = if(TNOM=="") then 298.15 else TNOM endif
+NTSNK = if(TSNK=="") then 25 else TSNK endif
+FileName=strcat(DataPath, "VHV6E_F223_500_90_plastic_v1.mdl")
+#uselib "ckt", "S4P"
+S4P:SNP1 gate _net12 _net13 drain source \
+	File=strcat(DataPath, "MRF300_level1_passive_Rev0.s4p") \ 
+	Type="touchstone" InterpMode="linear" InterpDom="" ExtrpMode="constant" Temp=NTSNK CheckPassivity=0
+NXP_MRF300N_FET2:T1 _net12 _net13 source thermal File=FileName Selft=Selft CTH=NCTH RTH=NRTH TSNK=NTSNK TNOM=NTNOM DataPath=DataPath
+end NXP_MRF300A_Level1_Rev0_SPmodel_FET2
+;***************************************************************************************
+define NXP_MRF300B_Level1_Rev0_SPmodel_FET2 ( drain source gate thermal ) 
+parameters Selft=0 TNOM="" TSNK=""  RTH=""  CTH="" DataPath="NXP_MRF300N_Data\"
+Options:Options1 TopologyCheck=yes ForceS_Params=yes ForceM_Params=yes SaveBranchCurrents=no OutputInternalNodes=no 
+
+RTHD=1.0e-5
+NRTH = if(RTH=="") then RTHD*1 else RTH*1 endif
+CTHD=1.0e-7
+NCTH = if(CTH=="") then CTHD/1 else CTH/1 endif
+NTNOM = if(TNOM=="") then 298.15 else TNOM endif
+NTSNK = if(TSNK=="") then 25 else TSNK endif
+FileName=strcat(DataPath, "VHV6E_F223_500_90_plastic_v1.mdl")
+#uselib "ckt", "S4P"
+S4P:SNP1 gate _net12 _net13 drain source \
+	File=strcat(DataPath, "MRF300_level1_passive_Rev0.s4p") \ 
+	Type="touchstone" InterpMode="linear" InterpDom="" ExtrpMode="constant" Temp=NTSNK CheckPassivity=0
+NXP_MRF300N_FET2:T1 _net12 _net13 source thermal File=FileName Selft=Selft CTH=NCTH RTH=NRTH TSNK=NTSNK TNOM=NTNOM DataPath=DataPath
+end NXP_MRF300B_Level1_Rev0_SPmodel_FET2
+
+

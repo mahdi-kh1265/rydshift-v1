@@ -1,0 +1,6 @@
+# Library Defs for editing the MRF300N_Level1_Rev0_DK design kit
+# Remove this from the design kit before distributing to customers.
+DEFINE MRF300N_Level1_Rev0_DK MRF300N_Level1_Rev0_DK
+ASSIGN MRF300N_Level1_Rev0_DK libMode readOnly
+DEFINE MRF300N_Level1_Rev0_DK_tech MRF300N_Level1_Rev0_DK_tech
+ASSIGN MRF300N_Level1_Rev0_DK_tech libMode readOnly

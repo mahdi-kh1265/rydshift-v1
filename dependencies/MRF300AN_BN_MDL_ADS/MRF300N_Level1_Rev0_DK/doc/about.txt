@@ -1,0 +1,5 @@
+Name: MRF300N_Level1_Rev0_DK
+Version: MRF300N_Level1_Rev0_DK
+Date: 05/11/2018
+Description: NXP RF High Power Model 1.8-250MHz, 300W CW, 50V LDMOSFET
+Updated: This SPDK was included in the comprehensive SPDK QA, and may have had bug fixes on May 24, 2019. 
