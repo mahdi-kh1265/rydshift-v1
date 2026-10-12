@@ -1,0 +1,351 @@
+﻿pages ['Contours on Smith Charts and Impedance Plots', 'Equations', 'Minimum Bias Current Data', 'Power Delivered versus PAE', 'Gain versus PAE'] dataset HB1Tone_LoadPull_PSweep path C:\Users\mahdi\Documents\rydshift-v1\rot-eo_wrk\data
+PAGE Contours on Smith Charts and Impedance Plots Counter({'Listing': 46, 'Text': 21, 'Equation': 10, 'Box': 7, 'RectPlot': 7, 'SmithChart': 3, 'Circle': 1, 'Group': 1})
+Listing 'Bias Current' ['BiasCurrent_at_MinGainComp']
+Listing None ['MinGainCompRho']
+Box
+EQ 'PAE_step=5'
+EQ 'NumPAE_lines=5'
+Listing None ['PAEmax']
+Listing None ['Zload_at_MinGainComp']
+TEXT None
+TEXT None
+Box
+TEXT None
+EQ 'Z0new=20'
+TEXT None
+Listing None ['PAE_at_MinGainComp']
+Listing None ['GainCompMin']
+Listing None ['Gain_at_MinGainComp']
+Listing None ['GainComp_at_MaxGain']
+Listing None ['PAE_at_MaxGain']
+Listing None ['Gain_at_MaxGain']
+Listing None ['BiasCurrent_at_MaxGain']
+Listing None ['Z_In_at_MinGainComp']
+TEXT None
+TEXT None
+TEXT None
+TEXT None
+EQ 'NumGain_lines=5'
+EQ 'Gain_step=1'
+EQ 'NumPower_lines=5'
+EQ 'PowerStep=1'
+Listing None ['MaxGain_Rho']
+Listing None ['Zload_at_MaxGain']
+Listing None ['Pdel_dBm_at_MinGainComp']
+Listing None ['Z_In_at_MaxGain']
+Listing None ['Pdel_dBm_at_MaxGain']
+Listing None ['Gain_at_MaxPAE']
+Listing None ['BiasCurrent_at_MaxPAE']
+Listing None ['MaxPAE_Rho']
+Listing None ['Zload_at_MaxPAE']
+Listing None ['Z_In_at_MaxPAE']
+Listing None ['GainComp_at_MaxPAE']
+Listing None ['Pdel_dBm_at_MaxPAE']
+Box
+Box
+Box
+Listing None ['GainComp_at_m1']
+Listing None ['PAE_at_m1']
+Listing None ['Gain_at_m1']
+Listing None ['BiasCurrent_at_m1']
+TEXT None
+Listing None ['Rho_at_m1']
+Listing None ['Zload_at_m1']
+Listing None ['Z_In_at_m1']
+Listing None ['Pdel_dBm_at_m1']
+Box
+SmithChart None ['Rhos_Where_Desired_Power_Not_Satisfied', 'PAE_contours', 'surface_samples', 'Rho_In_Fund', 'Rho_In_Fund_with_m1_Load']
+SmithChart None ['PAE_contours_scaled', 'Rho_In_Fund_scaled', 'surface_samples_scaled']
+TEXT None
+TEXT None
+TEXT None
+Circle
+Group
+Box
+Listing 'Fundamental Source Z' ['Z_s_fund_O[0,0,0]']
+RectPlot 'Transducer Power Gain and Compression' ['vs(Gain, Pdel_dBm)', 'vs(Gain_at_m1,Pdel_dBm_at_m1)', 'vs(GainCompression[imag_index,real_index,::], Pdel_dBm[imag_index,real_index,::])', 'vs(GainComp_at_m1,Pdel_dBm_at_m1)', 'vs(Gain[imag_index,real_index,::],Pdel_dBm[imag_index,real_index,::])']
+RectPlot 'Transducer Power Gain and Compression' ['vs(Gain, Pdel_dBm)', 'vs(Gain_at_MaxPAE,Pdel_dBm_at_MaxPAE)', 'vs(GainCompression[MaxImagIndexPAE,MaxRealIndexPAE,::], Pdel_dBm[MaxImagIndexPAE,MaxRealIndexPAE,::])', 'vs(GainComp_at_MaxPAE,Pdel_dBm_at_MaxPAE)', 'vs(Gain[MaxImagIndexPAE,MaxRealIndexPAE,::],Pdel_dBm[MaxImagIndexPAE,MaxRealIndexPAE,::])']
+RectPlot 'Transducer Power Gain and Compression' ['vs(Gain, Pdel_dBm)', 'vs(Gain_at_MaxGain,Pdel_dBm_at_MaxGain)', 'vs(GainCompression[MaxImagIndexGain,MaxRealIndexGain,::], Pdel_dBm[MaxImagIndexGain,MaxRealIndexGain,::])', 'vs(GainComp_at_MaxGain,Pdel_dBm_at_MaxGain)', 'vs(Gain[MaxImagIndexGain,MaxRealIndexGain,::],Pdel_dBm[MaxImagIndexGain,MaxRealIndexGain,::])']
+RectPlot 'Transducer Power Gain and Compression' ['vs(Gain, Pdel_dBm)', 'vs(Gain_at_MinGainComp,Pdel_dBm_at_MinGainComp)', 'vs(GainCompression[MinImagIndexGComp,MinRealIndexGComp,::],Pdel_dBm[MinImagIndexGComp,MinRealIndexGComp,::])', 'vs(GainCompMin,Pdel_dBm_at_MinGainComp)', 'vs(Gain[MinImagIndexGComp,MinRealIndexGComp,::],Pdel_dBm[MinImagIndexGComp,MinRealIndexGComp,::])']
+TEXT None
+EQ 'NumGainComp_lines=5'
+EQ 'GainCompStep=0.1'
+TEXT None
+Listing None ['Z_at_marker_GC']
+Listing None ['Z_at_marker_G']
+RectPlot None ['vs(imag(Load_Zs_Where_Desired_Power_Not_Satisfied),real(Load_Zs_Where_Desired_Power_Not_Satisfied))', 'vs(imag(GainComp_contours_Z),real(GainComp_contours_Z))', 'vs(imag(Gain_contours_Z),real(Gain_contours_Z))\t']
+TEXT None
+RectPlot None ['vs(imag(Load_Zs_Where_Desired_Power_Not_Satisfied),real(Load_Zs_Where_Desired_Power_Not_Satisfied))', 'vs(imag(Z_surface_samples),real(Z_surface_samples))', 'vs(imag(Z_In_Fund),real(Z_In_Fund))', 'vs(imag(Z_In_with_m2_load),real(Z_In_with_m2_load))', 'vs(imag(PAE_contours_Z),real(PAE_contours_Z))']
+TEXT None
+Listing None ['m2_Z']
+TEXT None
+Listing None ['sort(indep(Gain_contours[::,0,0]),"descending")']
+Listing None ['sort(indep(GainComp_contours[::,0,0]),"ascending")']
+TEXT None
+RectPlot None ['vs([ceiling_Pdelmax-10::0.5::MaxValue],[ceiling_Pdelmax-10::0.5::MaxValue])']
+TEXT None
+TEXT None
+Listing None ['indep(Gain_Z)+j*Gain_Z']
+Listing None ['indep(GComp_Z)+j*GComp_Z']
+Listing None ['indep(PAE_Z)+j*PAE_Z']
+Listing None ['sort(indep(PAE_contours[::,0,0]),"descending")']
+TEXT None
+Listing None ['GainComp_warning']
+Listing None ['PAE_warning']
+Listing None ['Gain_warning']
+Listing None ['m1_warning']
+EQ 'Show_Rhos_Where_Desired_Power_Not_Satisfied=1'
+SmithChart ' ' ['Rhos_Where_Desired_Power_Not_Satisfied', 'Gain_contours', 'GainComp_contours']
+PAGE Equations Counter({'Equation': 155, 'Text': 11, 'Box': 8, 'RectPlot': 4, 'Listing': 3})
+EQ 'BiasCurrent=real(Is_1.i[::,::,::,0]+Is_2.i[::,::,::,0])'
+EQ 'MinBiasCurrent=Min_BiasCurrent_Data[0]'
+EQ 'MinImagIndexC=Min_BiasCurrent_Data[1]'
+EQ 'MinRealIndexC=Min_BiasCurrent_Data[2]'
+EQ 'MinCurrentRho=surface_samples[MinImagIndexC,MinRealIndexC]'
+EQ 'PAEmax=Max_PAE_Data[0]'
+EQ 'Zload_at_MinCurrent=(conj(Z0)+Z0*MinCurrentRho)/(1-MinCurrentRho)'
+Box
+TEXT None
+EQ 'PAE_contours_scaled=(PAE_contours_Z-conj(Z0new))/(PAE_contours_Z+Z0new)'
+TEXT None
+TEXT None
+TEXT None
+EQ 'Zl_I_Bias=zin(BiasCurrent_contours,Z0)'
+EQ 'BiasCurrentContours_scaled=(Zl_I_Bias-conj(Z0new))/(Zl_I_Bias+Z0new)'
+EQ 'Z_In_Fund=Interpolated_V_In/Interpolated_I_In'
+EQ 'Rho_In_Fund=(Z_In_Fund-conj(Z0))/(Z_In_Fund+Z0)'
+EQ 'imag_index=find_index(imag_indexs11,imag(m1))'
+EQ 'real_index=find_index(real_indexs11[imag_index,::],real(m1))'
+TEXT None
+Box
+EQ 'GainTransMax=Max_Gain_Data[0]'
+EQ 'PAE_at_MinCurrent=Interpolated_PAE[MinImagIndexC,MinRealIndexC]'
+EQ 'GainComp_at_MinCurrent=Interpolated_GainComp[MinImagIndexC,MinRealIndexC]'
+EQ 'Gain_at_MinCurrent=Interpolated_Gain[MinImagIndexC,MinRealIndexC]'
+EQ 'MinImagIndexGComp=Min_GainComp_Data[1]'
+EQ 'MinRealIndexGComp=Min_GainComp_Data[2]'
+EQ 'PAE_at_MinGainComp=Interpolated_PAE[MinImagIndexGComp,MinRealIndexGComp]'
+EQ 'Gain_at_MinGainComp=Interpolated_Gain[MinImagIndexGComp,MinRealIndexGComp]'
+EQ 'BiasCurrent_at_MinGainComp=Interpolated_BiasCurrent[MinImagIndexGComp,MinRealIndexGComp]'
+EQ 'Z_In_at_MinCurrent=Z_In_Fund[MinImagIndexC,MinRealIndexC]'
+Listing None ['what(Z_In_Fund)']
+TEXT None
+Box
+EQ 'Zload_at_MinGainComp=(conj(Z0)+Z0*MinGainCompRho)/(1-MinGainCompRho)'
+EQ 'MinGainCompRho=surface_samples[MinImagIndexGComp,MinRealIndexGComp]'
+EQ 'Z_In_at_MinGainComp=Z_In_Fund[MinImagIndexGComp,MinRealIndexGComp]'
+EQ 'Pdel_dBm_at_MinCurrent=Interpolated_Pdel_dBm[MinImagIndexC,MinRealIndexC]'
+EQ 'Pdel_dBm_at_MinGainComp=Interpolated_Pdel_dBm[MinImagIndexGComp,MinRealIndexGComp]'
+EQ 'MaxRealIndexPAE=Max_PAE_Data[2]'
+EQ 'MaxImagIndexPAE=Max_PAE_Data[1]'
+EQ 'Gain_at_MaxPAE=Interpolated_Gain[MaxImagIndexPAE,MaxRealIndexPAE]'
+EQ 'BiasCurrent_at_MaxPAE=Interpolated_BiasCurrent[MaxImagIndexPAE,MaxRealIndexPAE]'
+EQ 'MaxPAE_Rho=surface_samples[MaxImagIndexPAE,MaxRealIndexPAE]'
+EQ 'Zload_at_MaxPAE=(conj(Z0)+Z0*MaxPAE_Rho)/(1-MaxPAE_Rho)'
+EQ 'Z_In_at_MaxPAE=Z_In_Fund[MaxImagIndexPAE,MaxRealIndexPAE]'
+EQ 'GainComp_at_MaxPAE=Interpolated_GainComp[MaxImagIndexPAE,MaxRealIndexPAE]'
+EQ 'Pdel_dBm_at_MaxPAE=Interpolated_Pdel_dBm[MaxImagIndexPAE,MaxRealIndexPAE]'
+RectPlot None ['Interpolated_Gain', 'Interpolated_GainComp']
+EQ 'Rho_In_Fund_scaled=(Z_In_Fund-conj(Z0new))/(Z_In_Fund+Z0new)'
+EQ 'surface_samples_scaled=(Z_surface_samples-conj(Z0new))/(Z_surface_samples+Z0new)'
+EQ 'Z_surface_samples=(conj(Z0)+Z0*surface_samples)/(1-surface_samples)'
+EQ 'PAE_at_m1=Interpolated_PAE[imag_index,real_index]'
+EQ 'Gain_at_m1=Interpolated_Gain[imag_index,real_index]'
+EQ 'BiasCurrent_at_m1=Interpolated_BiasCurrent[imag_index,real_index]'
+EQ 'Zload_at_m1=(conj(Z0)+Z0*Rho_at_m1)/(1-Rho_at_m1)'
+EQ 'Rho_at_m1=surface_samples[imag_index,real_index]'
+EQ 'Z_In_at_m1=Z_In_Fund[imag_index,real_index]'
+EQ 'Pdel_dBm_at_m1=Interpolated_Pdel_dBm[imag_index,real_index]'
+EQ 'GainComp_at_m1=Interpolated_GainComp[imag_index,real_index]'
+Listing None ['what(Pdel_dBm)']
+EQ 'Rho_In_Fund_with_m1_Load=Rho_In_Fund[imag_index,real_index]'
+EQ 'InterpType=2'
+TEXT None
+Box
+EQ 'GainTransducer_at_m1=Interpolated_Gain[imag_index,real_index]'
+EQ 'Pdel_dBm_values_m1=Pdel_dBm[imag_index,real_index,::]'
+EQ 'Pdel_dBm_values_MaxPAE=Pdel_dBm[MaxImagIndexPAE,MaxRealIndexPAE,::]'
+EQ 'Gain_at_MinBiasCurrent=Interpolated_Gain[MinImagIndexC,MinRealIndexC]'
+EQ 'Pdel_dBm_values_MinBiasCurrent=Pdel_dBm[MinImagIndexC,MinRealIndexC,::]'
+EQ 'GainComp_at_MinBiasCurrent=Interpolated_GainComp[MinImagIndexC,MinRealIndexC]'
+EQ 'Pdel_dBm_at_MinBiasCurrent=Interpolated_Pdel_dBm[MinImagIndexC,MinRealIndexC]'
+EQ 'GainCompMin=Min_GainComp_Data[0]'
+EQ 'CurrentStep=10m'
+EQ 'NumCurrent_lines=5'
+EQ 'Z_at_marker_G=(conj(Z0)+Z0*G)/(1-G)'
+EQ 'Z_at_marker_GC=(conj(Z0)+Z0*GC)/(1-GC)'
+EQ 'Z_In_with_m2_load=Z_In_Fund[m2_imag_index,m2_real_index]'
+Listing None ['m2_indep_values']
+EQ 'm2_indep_values=get_indep_values(real(Z_surface_samples),indep(m2))'
+EQ 'm2_imag_index=find_index(imag_indexs11,m2_indep_values[1])'
+EQ 'm2_real_index=find_index(real_indexs11[m2_imag_index,::],m2_indep_values[0])'
+EQ 'm2_Z=indep(m2)+j*m2'
+EQ 'Pdelmax = max(max(max(Pdel_dBm)))'
+Box
+EQ 'ceiling_Pdelmax=ceil(Pdelmax)'
+EQ 'Gain=Pdel_dBm-indep(Pdel_dBm)'
+EQ 'Interpolated_GainComp_vs_Pdel_dBm=interpolate_y_vs_x(GainCompression,Pdel_dBm,desired_Pdel_dBm,interpStepSize,interpType)'
+EQ 'Interpolated_PAE_vs_Pdel_dBm=interpolate_y_vs_x(PAE,Pdel_dBm,desired_Pdel_dBm,interpStepSize,interpType)'
+EQ 'Interpolated_Gain_vs_Pdel_dBm=interpolate_y_vs_x(Gain,Pdel_dBm,desired_Pdel_dBm,interpStepSize,interpType)'
+EQ 'Gain_contours=contour_ex(Interpolated_Gain,,Gain_step,NumGain_lines,,2,,"RI")'
+EQ 'PAE_contours=contour_ex(Interpolated_PAE,,PAE_step,NumPAE_lines,,2,,"RI")'
+EQ 'Interpolated_Gain=vs(Interpolated_Gain_vs_Pdel_dBm,real_indexs11)'
+EQ 'Interpolated_PAE=vs(Interpolated_PAE_vs_Pdel_dBm,real_indexs11)'
+EQ 'Gain_contours_Z=(conj(Z0)+Z0*Gain_contours)/(1-Gain_contours)'
+EQ 'PAE_contours_Z=(conj(Z0)+Z0*PAE_contours)/(1-PAE_contours)'
+EQ 'Interpolated_GainComp=vs(Interpolated_GainComp_vs_Pdel_dBm,real_indexs11)'
+EQ 'GainComp_contours=contour_ex(Interpolated_GainComp,,GainCompStep,NumGainComp_lines,,2,"Min","RI")'
+EQ 'GainComp_contours_Z=(conj(Z0)+Z0*GainComp_contours)/(1-GainComp_contours)'
+EQ 'interpType="spline"'
+EQ 'interpStepSize=0.05'
+TEXT None
+EQ 'Interpolated_BiasCurrent_vs_Pdel_dBm=interpolate_y_vs_x(BiasCurrent,Pdel_dBm,desired_Pdel_dBm,interpStepSize,interpType)'
+EQ 'BiasCurrent_contours=contour_ex(Interpolated_BiasCurrent,,CurrentStep,NumCurrent_lines,,2,"Min","RI")'
+EQ 'Interpolated_BiasCurrent=vs(Interpolated_BiasCurrent_vs_Pdel_dBm,real_indexs11)'
+EQ 'BiasCurrent_contours_Z=(conj(Z0)+Z0*BiasCurrent_contours)/(1-BiasCurrent_contours)'
+EQ 'Interpolated_V_In_vs_Pdel_dBm=interpolate_y_vs_x(V_In[1],Pdel_dBm,desired_Pdel_dBm,interpStepSize,interpType)'
+EQ 'Interpolated_V_In=vs(Interpolated_V_In_vs_Pdel_dBm,real_indexs11)'
+EQ 'Interpolated_I_In_vs_Pdel_dBm=interpolate_y_vs_x(I_In.i[1],Pdel_dBm,desired_Pdel_dBm,interpStepSize,interpType)'
+EQ 'Interpolated_I_In=vs(Interpolated_I_In_vs_Pdel_dBm,real_indexs11)'
+EQ 'Interpolated_Pdel_dBm=indep(Interpolated_PAE_vs_Pdel_dBm)'
+EQ 'MaxRealIndexGain=Max_Gain_Data[2]'
+EQ 'MaxImagIndexGain=Max_Gain_Data[1]'
+EQ 'Gain_at_MaxGain=Interpolated_Gain[MaxImagIndexGain,MaxRealIndexGain]'
+EQ 'BiasCurrent_at_MaxGain=Interpolated_BiasCurrent[MaxImagIndexGain,MaxRealIndexGain]'
+EQ 'MaxGain_Rho=surface_samples[MaxImagIndexGain,MaxRealIndexGain]'
+EQ 'Zload_at_MaxGain=(conj(Z0)+Z0*MaxGain_Rho)/(1-MaxGain_Rho)'
+EQ 'Z_In_at_MaxGain=Z_In_Fund[MaxImagIndexGain,MaxRealIndexGain]'
+EQ 'GainComp_at_MaxGain=Interpolated_GainComp[MaxImagIndexGain,MaxRealIndexGain]'
+EQ 'Pdel_dBm_at_MaxGain=Interpolated_Pdel_dBm[MaxImagIndexGain,MaxRealIndexGain]'
+EQ 'Pdel_dBm_values_MaxGain=Pdel_dBm[MaxImagIndexGain,MaxRealIndexGain,::]'
+EQ 'PAE_at_MaxGain=Interpolated_PAE[MaxImagIndexGain,MaxRealIndexGain]'
+RectPlot 'PAE versus output power, dBm' ['vs(PAE,Pdel_dBm)', 'Interpolated_PAE_vs_Pdel_dBm']
+RectPlot 'Gain versus output power, dBm' ['plot_vs(Gain, Pdel_dBm)', 'Interpolated_Gain_vs_Pdel_dBm']
+RectPlot 'Gain Compression versus output power, dBm' ['plot_vs(GainCompression, Pdel_dBm)', 'Interpolated_GainComp_vs_Pdel_dBm']
+EQ 'Use_Max_Gain_For_GComp_Reference=1'
+Box
+TEXT None
+EQ 'MaxValue=if (ceiling_Pdelmax-Pdelmax > 0.5) then ceiling_Pdelmax-0.5 else ceiling_Pdelmax'
+EQ 'Max_PAE_Data=find_best_value_with_condition(Interpolated_PAE,Interpolated_Pdel_dBm,"Max",desired_Pdel_dBm,interpStepSize)'
+EQ 'Min_BiasCurrent_Data=find_best_value_with_condition(Interpolated_BiasCurrent,Interpolated_Pdel_dBm,"Min",desired_Pdel_dBm,interpStepSize)'
+EQ 'Max_Gain_Data=find_best_value_with_condition(Interpolated_Gain,Interpolated_Pdel_dBm,"Max",desired_Pdel_dBm,interpStepSize)'
+EQ 'Min_GainComp_Data=find_best_value_with_condition(Interpolated_GainComp,Interpolated_Pdel_dBm,"Min",desired_Pdel_dBm,interpStepSize)'
+EQ 'surface_samples=real_indexs11+j*expand(imag_indexs11)'
+EQ 'PAE_warning=if (mag(Pdel_dBm_at_MaxPAE-desired_Pdel_dBm)>interpStepSize) then "Desired Power NOT Satisfied" else ""'
+EQ 'GainComp_warning=if (mag(Pdel_dBm_at_MinGainComp-desired_Pdel_dBm)>interpStepSize) then "Desired Power NOT Satisfied" else ""'
+EQ 'Gain_warning=if (mag(Pdel_dBm_at_MaxGain-desired_Pdel_dBm)>interpStepSize) then "Desired Power NOT Satisfied" else ""'
+EQ 'm1_warning=if (mag(Pdel_dBm_at_m1-desired_Pdel_dBm)>interpStepSize) then "Desired Power NOT Satisfied" else ""'
+EQ 'Bias_warning=if (mag(Pdel_dBm_at_MinBiasCurrent-desired_Pdel_dBm)>interpStepSize) then "Desired Power NOT Satisfied" else ""'
+Box
+TEXT None
+EQ 'Z0=Z0_O[0,0,0]'
+EQ 'Values=get_indep_values(vs(Pdel_dBm[Pavs_dBm_indx],PAE[Pavs_dBm_indx]),mPdel_vs_PAE)'
+EQ 'Im_mPdel_vs_PAE_index=find(Values[1]==imag_indexs11)'
+EQ 'Re_mPdel_vs_PAE_index=find(PAE[Im_mPdel_vs_PAE_index,::,Pavs_dBm_indx]==Values[0])'
+EQ 'mPdel_vs_PAE_Rho=surface_samples[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index]'
+EQ 'Zload_at_mPdel_vs_PAE=(conj(Z0)+Z0*mPdel_vs_PAE_Rho)/(1-mPdel_vs_PAE_Rho)'
+EQ 'BiasCurrent_at_mPdel_vs_PAE=BiasCurrent[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,Pavs_dBm_indx]'
+EQ 'Z_In_at_mPdel_vs_PAE=Z_In_Fund[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index]'
+EQ 'PAE_at_mPdel_vs_PAE=PAE[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,Pavs_dBm_indx]'
+EQ 'Pdel_dBm_at_mPdel_vs_PAE=Pdel_dBm[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,Pavs_dBm_indx]'
+EQ 'Gain_at_mPdel_vs_PAE=Gain[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,Pavs_dBm_indx]'
+EQ 'GainComp_at_mPdel_vs_PAE=GainCompression[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,Pavs_dBm_indx]'
+EQ 'Pdel_dBm_contours_at_1_Pavs=contour_ex(Pdel_dBm[Pavs_dBm_indx],,PowerStep,NumPower_lines,,2,,"RI")'
+EQ 'PAE_contours_at_1_Pavs=contour_ex(PAE[Pavs_dBm_indx],,PAE_step,NumPAE_lines,,2,,"RI")'
+EQ 'Z_Source_Fund=Z_s_fund_O[0,0,0]'
+EQ 'Z_Source_2nd=Z_s_2nd_O[0,0,0]'
+EQ 'Z_Source_3rd=Z_s_3rd_O[0,0,0]'
+EQ 'Z_Load_2nd=Vload[2]/(Iload.i[2]+1e-12)'
+EQ 'Z_Load_3rd=Vload[3]/(Iload.i[3]+1e-12)'
+EQ 'ValuesG=get_indep_values(vs(Interpolated_Gain,Interpolated_PAE),mGain_vs_PAE)'
+EQ 'Im_mGain_vs_PAE_index=find(ValuesG[1]==HB1.HB.X1.X1.imag_indexs11)'
+EQ 'Re_mGain_vs_PAE_index=find(Interpolated_PAE[Im_mGain_vs_PAE_index,::]==ValuesG[0])'
+EQ 'mGain_vs_PAE_Rho=surface_samples[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index]'
+EQ 'Zload_at_mGain_vs_PAE=(conj(Z0)+Z0*mGain_vs_PAE_Rho)/(1-mGain_vs_PAE_Rho)'
+EQ 'BiasCurrent_at_mGain_vs_PAE=Interpolated_BiasCurrent[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index]'
+EQ 'Z_In_at_mGain_vs_PAE=Z_In_Fund[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index]'
+EQ 'PAE_at_mGain_vs_PAE=Interpolated_PAE[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index]'
+EQ 'Pdel_dBm_at_mGain_vs_PAE=Interpolated_Pdel_dBm[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index]'
+EQ 'Gain_at_mGain_vs_PAE=Interpolated_Gain[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index]'
+EQ 'Z_at_marker_m5=(conj(Z0)+Z0*m5)/(1-m5)'
+EQ 'Z_at_marker_m4=(conj(Z0)+Z0*m4)/(1-m4)'
+TEXT None
+Box
+EQ 'GainComp_at_mGain_vs_PAE=Interpolated_GainComp[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index]'
+EQ 'Gain_vs_PAE_warning=if (mag(Pdel_dBm_at_mGain_vs_PAE-desired_Pdel_dBm)>interpStepSize) then "Desired Power NOT Satisfied" else ""'
+EQ 'Rhos_Where_Desired_Power_Not_Satisfied0=if (mag(vs(Interpolated_Pdel_dBm,real_indexs11)-desired_Pdel_dBm)>interpStepSize) then surface_samples else complex(-0.9999,0) endif'
+EQ 'Rhos_Where_Desired_Power_Not_Satisfied=if (Show_Rhos_Where_Desired_Power_Not_Satisfied) then Rhos_Where_Desired_Power_Not_Satisfied0 else complex(-0.9999,0) endif'
+EQ 'Load_Zs_Where_Desired_Power_Not_Satisfied=stoz(Rhos_Where_Desired_Power_Not_Satisfied)'
+EQ 'GainCompression=vs(if (sweep_dim(Gain)>1) then expand(max(Gain[Gain_ref_index]))-Gain else Gain[0]-Gain,Pavs_dBm)'
+EQ 'Gain_ref_index=if (!Use_Max_Gain_For_GComp_Reference) then 0 else :: endif '
+PAGE Minimum Bias Current Data Counter({'Listing': 9, 'Text': 1, 'Box': 1, 'RectPlot': 1})
+Listing None ['MinBiasCurrent']
+Listing None ['MinCurrentRho']
+Listing None ['Zload_at_MinCurrent']
+Listing None ['PAE_at_MinCurrent']
+Listing None ['GainComp_at_MinCurrent']
+Listing None ['Gain_at_MinCurrent']
+Listing None ['Z_In_at_MinCurrent']
+TEXT None
+Listing None ['Pdel_dBm_at_MinCurrent']
+Box
+RectPlot 'Transducer Power Gain and Compression' ['vs(Gain, Pdel_dBm)', 'vs(Gain_at_MinCurrent,Pdel_dBm_at_MinBiasCurrent)', 'vs(GainCompression[MinImagIndexC,MinRealIndexC,::], Pdel_dBm[MinImagIndexC,MinRealIndexC,::])', 'vs(GainComp_at_MinCurrent,Pdel_dBm_at_MinBiasCurrent)', 'vs(Gain[MinImagIndexC,MinRealIndexC,::], Pdel_dBm[MinImagIndexC,MinRealIndexC,::])']
+Listing None ['Bias_warning']
+PAGE Power Delivered versus PAE Counter({'Listing': 15, 'Text': 10, 'RectPlot': 4, 'Box': 2, 'SmithChart': 1})
+Listing None ['PAE_at_mPdel_vs_PAE']
+Listing None ['Gain_at_mPdel_vs_PAE']
+Listing None ['BiasCurrent_at_mPdel_vs_PAE']
+TEXT None
+Listing None ['mPdel_vs_PAE_Rho']
+Listing None ['Zload_at_mPdel_vs_PAE']
+Listing None ['Z_In_at_mPdel_vs_PAE']
+Listing None ['Pdel_dBm_at_mPdel_vs_PAE']
+Box
+RectPlot None ['plot_vs(Pdel_dBm[Pavs_dBm_indx], PAE[Pavs_dBm_indx])']
+Box
+RectPlot None ['vs([0::sweep_size(Pavs_dBm[0,0,::])-1],Pavs_dBm[0,0,::])']
+TEXT None
+Listing None ['GainComp_at_mPdel_vs_PAE']
+RectPlot 'Transducer Power Gain and Compression' ['vs(Gain, Pdel_dBm)', 'vs(Gain_at_mPdel_vs_PAE,Pdel_dBm_at_mPdel_vs_PAE)', 'vs(GainCompression[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,::],Pdel_dBm[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,::])', 'vs(GainComp_at_mPdel_vs_PAE,Pdel_dBm_at_mPdel_vs_PAE)', 'vs(Gain[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,::],Pdel_dBm[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,::])']
+SmithChart None ['PAE_contours_at_1_Pavs', 'Pdel_dBm_contours_at_1_Pavs', 'mPdel_vs_PAE_Rho']
+Listing None ['sort(indep(PAE_contours_at_1_Pavs[::,0,0]),"descending")']
+TEXT None
+TEXT None
+Listing None ['sort(indep(Pdel_dBm_contours_at_1_Pavs[::,0,0]),"descending")']
+TEXT None
+TEXT None
+TEXT None
+Listing None ['Z_Source_Fund']
+TEXT None
+Listing None ['Z_Source_2nd']
+Listing None ['Z_Source_3rd']
+Listing None ['Z_Load_2nd[0,0,0]']
+Listing None ['Z_Load_3rd[0,0,0]']
+TEXT None
+TEXT None
+RectPlot 'Power-Added Efficiency, %' ['vs(PAE, Pdel_dBm)', 'vs(PAE_at_mPdel_vs_PAE,Pdel_dBm_at_mPdel_vs_PAE)', 'vs(PAE[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,::],Pdel_dBm[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,::])']
+PAGE Gain versus PAE Counter({'Listing': 12, 'Text': 6, 'RectPlot': 3, 'SmithChart': 1, 'Group': 1, 'Box': 1})
+RectPlot None ['vs(Interpolated_Gain,Interpolated_PAE)']
+SmithChart None ['Rhos_Where_Desired_Power_Not_Satisfied', 'Gain_contours', 'PAE_contours', 'mGain_vs_PAE_Rho']
+Group
+Listing None ['PAE_at_mGain_vs_PAE']
+Listing None ['Gain_at_mGain_vs_PAE']
+Listing None ['BiasCurrent_at_mGain_vs_PAE']
+TEXT None
+Listing None ['mGain_vs_PAE_Rho']
+Listing None ['Zload_at_mGain_vs_PAE']
+Listing None ['Z_In_at_mGain_vs_PAE']
+Listing None ['Pdel_dBm_at_mGain_vs_PAE']
+Box
+Listing None ['Z_at_marker_m5']
+Listing None ['Z_at_marker_m4']
+TEXT None
+TEXT None
+Listing None ['sort(indep(Gain_contours[::,0,0]),"descending")']
+TEXT None
+TEXT None
+Listing None ['GainComp_at_mGain_vs_PAE']
+Listing None ['Gain_vs_PAE_warning']
+RectPlot 'Transducer Power Gain and Compression' ['vs(Gain, Pdel_dBm)', 'vs(Gain_at_mGain_vs_PAE,Pdel_dBm_at_mGain_vs_PAE)', 'vs(GainCompression[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index,::],Pdel_dBm[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index,::])', 'vs(GainComp_at_mGain_vs_PAE,Pdel_dBm_at_mGain_vs_PAE)', 'vs(Gain[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index,::],Pdel_dBm[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index,::])']
+TEXT None
+RectPlot 'Power-Added Efficiency, %' ['vs(PAE, Pdel_dBm)', 'vs(PAE_at_mGain_vs_PAE,Pdel_dBm_at_mGain_vs_PAE)', 'vs(PAE[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index,::],Pdel_dBm[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index,::])']

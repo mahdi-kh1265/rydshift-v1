@@ -1,0 +1,11 @@
+[19:43:32] Y@70 target 48.47 dBm; staged ZL=5.21+9.95j ZS=3.68+8.79j PAE=83.74
+[19:45:06] Y@70 refined: {"start": "refined", "nfev": 70, "nsim": 69, "converged": false, "runtime_s": 93.579, "Pavs": 22.42, "Pdel": 48.468, "PAE": 85.146, "Gain": 26.048, "GC": 1.456, "Idc": 1.647} ZL=4.58+10.10j ZS=6.11+5.04j
+[19:46:39] Y@70 perturb1: {"start": "perturb1", "nfev": 70, "nsim": 69, "converged": false, "runtime_s": 91.498, "Pavs": 22.185, "Pdel": 48.468, "PAE": 85.11, "Gain": 26.283, "GC": 1.454, "Idc": 1.648} ZL=4.77+10.17j ZS=2.25+7.29j
+[19:46:42] Y@70    seed restored at t=0.25 toward staged solution
+[19:48:17] Y@70 perturb2: {"start": "perturb2", "nfev": 70, "nsim": 69, "converged": false, "runtime_s": 95.136, "Pavs": 23.373, "Pdel": 48.468, "PAE": 85.339, "Gain": 25.096, "GC": 1.229, "Idc": 1.643} ZL=4.83+10.58j ZS=4.21+10.03j
+[19:48:19] Y@70    seed restored at t=0.25 toward staged solution
+[19:49:52] Y@70 neighbour60MHz: {"start": "neighbour60MHz", "nfev": 70, "nsim": 69, "converged": false, "runtime_s": 92.589, "Pavs": 21.838, "Pdel": 48.468, "PAE": 84.647, "Gain": 26.63, "GC": 1.453, "Idc": 1.657} ZL=5.01+10.13j ZS=5.70+9.98j
+[19:51:24] Y@70 neighbour80MHz: {"start": "neighbour80MHz", "nfev": 70, "nsim": 69, "converged": false, "runtime_s": 91.132, "Pavs": 21.926, "Pdel": 48.468, "PAE": 85.106, "Gain": 26.543, "GC": 1.45, "Idc": 1.648} ZL=4.76+10.16j ZS=3.96+6.68j
+[19:51:24] Y@70 OPT: ZL=4.83+10.58j ZS=4.21+10.03j PAE=85.339 Gain=25.10 GC=1.23 (perturb2)
+[19:54:28] Y@70    scan improved optimum (source): PAE=85.384
+[19:54:31] Y@70 DESIGN: ZL=4.83+10.58j ZS=2.81+7.24j PAE=85.343 Gain=25.15 GC=0.37 Pavs=23.32; direct Pdel err opt=+0.003 design=+0.008 dB

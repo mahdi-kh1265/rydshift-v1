@@ -1,0 +1,9 @@
+[18:59:42] X@6 target 37.16 dBm; staged ZL=8.50-44.35j ZS=82.33-18.86j PAE=59.40
+[19:01:12] X@6 refined: {"start": "refined", "nfev": 70, "nsim": 69, "converged": false, "runtime_s": 89.055, "Pavs": -2.156, "Pdel": 37.162, "PAE": 59.491, "Gain": 39.318, "GC": 0.776, "Idc": 0.175} ZL=8.38-44.23j ZS=83.62-14.77j
+[19:02:44] X@6 perturb1: {"start": "perturb1", "nfev": 70, "nsim": 69, "converged": false, "runtime_s": 90.835, "Pavs": -2.146, "Pdel": 37.162, "PAE": 59.474, "Gain": 39.307, "GC": 0.865, "Idc": 0.175} ZL=8.28-44.50j ZS=92.05-5.30j
+[19:04:15] X@6 perturb2: {"start": "perturb2", "nfev": 70, "nsim": 69, "converged": false, "runtime_s": 88.857, "Pavs": -1.931, "Pdel": 37.162, "PAE": 59.499, "Gain": 39.093, "GC": 0.815, "Idc": 0.175} ZL=8.18-44.40j ZS=106.31+17.57j
+[19:04:21] X@6    seed restored at t=0.25 toward staged solution
+[19:06:26] X@6 neighbour10MHz: {"start": "neighbour10MHz", "nfev": 70, "nsim": 69, "converged": false, "runtime_s": 124.507, "Pavs": 0.85, "Pdel": 37.162, "PAE": 59.22, "Gain": 36.312, "GC": 0.723, "Idc": 0.176} ZL=7.74-44.01j ZS=224.27+191.35j
+[19:06:26] X@6 OPT: ZL=8.18-44.40j ZS=106.31+17.57j PAE=59.499 Gain=39.09 GC=0.81 (perturb2)
+[19:11:13] X@6    global load grid: 31/37 feasible; PAE>=best-1: 1  (best grid PAE 59.50)
+[19:11:16] X@6 DESIGN: ZL=8.18-44.40j ZS=51.60+24.10j PAE=59.299 Gain=38.57 GC=0.70 Pavs=-1.41; direct Pdel err opt=+0.000 design=+0.005 dB

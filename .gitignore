@@ -218,3 +218,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- ADS simulation scratch (large, regenerable) ---
+rot-eo_wrk/automation/runs/*
+!rot-eo_wrk/automation/runs/joint/
+rot-eo_wrk/automation/runs/joint/**/*.ds
+rot-eo_wrk/automation/runs/joint/**/*.net
+rot-eo_wrk/automation/runs/joint/**/*_out.txt
+rot-eo_wrk/automation/runs/joint/**/tmp/
+rot-eo_wrk/automation/runs/joint/*_softGC/
+rot-eo_wrk/automation/scratch/
+rot-eo_wrk/*_data/
+rot-eo_wrk/spectra.raw
+rot-eo_wrk/simLog.*

@@ -1,0 +1,4 @@
+[16:47:35] X@50 target Pdel=46.37 dBm  refined Pavs=18.27
+[16:47:35] X@50 start refined: ZL0=7.66+15.64j ZS0=5.46+8.70j
+[16:50:22] X@50 refined: {"start": "refined", "nfev": 108, "nsim": 108, "converged": true, "runtime_s": 167.246, "Pavs": 18.945, "Pdel": 46.37, "PAE": 82.688, "Gain": 27.425, "GC": 1.442, "Idc": 1.047} ZL=7.09+15.94j ZS=7.64+7.78j
+[16:50:22] X@50 start perturb1: ZL0=9.95+13.98j ZS0=6.43+8.20j

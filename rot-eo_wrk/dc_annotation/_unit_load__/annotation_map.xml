@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<annotation_files Simulator="hpeesofsim" Time="Sat Oct 10 22:13:37 2026" Version="1.0">
+ <File name="annotation_1.xml">
+  <Controller name="X1.HB1_(DC)">
+   <P>SweepVar: 5.0000000000000000e+07</P>
+   <P>X1.X1.imag_indexs11: 1.2212600000000001e-02</P>
+   <P>X1.X1.real_indexs11: -8.8275099999999995e-01</P>
+   <P>X1.Pavs_dBm: 5.0000000000000000e+00</P>
+  </Controller>
+ </File>
+ <File name="annotation_2.xml">
+  <Controller name="X1.HB1_(HB)">
+   <P>SweepVar: 5.0000000000000000e+07</P>
+   <P>X1.X1.imag_indexs11: 1.2212600000000001e-02</P>
+   <P>X1.X1.real_indexs11: -8.8275099999999995e-01</P>
+   <P>X1.Pavs_dBm: 5.0000000000000000e+00</P>
+  </Controller>
+ </File>
+</annotation_files>

@@ -1,0 +1,157 @@
+﻿##PAGE Contours on Smith Charts and Impedance Plots
+TEXT 'Set bias current \ncontour step size\nand PAE contour step\nsize (%), and number of\ncontour lines' Rect(top_left=(9250, -3625), bottom_right=(10980, -2790))
+TEXT 'Contours of constant PAE, simulated load \nreflection coefficients and corresponding \ninput reflection coefficients' Rect(top_left=(2125, 125), bottom_right=(5213, 623))
+TEXT 'Set new reference impedance:' Rect(top_left=(8875, 250), bottom_right=(11099, 417))
+TEXT 'Re-Normalized PAE contours' Rect(top_left=(8875, 1000), bottom_right=(10986, 1167))
+TEXT 'Contours of Constant Transducer Power \nGain and Gain Compression' Rect(top_left=(2000, -4250), bottom_right=(5006, -3916))
+TEXT 'At load that gives minimum gain compression:' Rect(top_left=(-3625, -4000), bottom_right=(465, -3806))
+TEXT 'At load that gives maximum PAE:' Rect(top_left=(-3375, -500), bottom_right=(-457, -306))
+TEXT 'At load that gives maximum gain:' Rect(top_left=(-3375, 2625), bottom_right=(-434, 2819))
+TEXT 'At load selected by marker m1:' Rect(top_left=(-3875, 5875), bottom_right=(-1128, 6069))
+SmithChart None Rect(top_left=(2363, 722), bottom_right=(5488, 3847))
+   trace: Rhos_Where_Desired_Power_Not_Satisfied | markers: []
+   trace: PAE_contours | markers: []
+   trace: surface_samples | markers: ['m1']
+   trace: Rho_In_Fund | markers: []
+   trace: Rho_In_Fund_with_m1_Load | markers: []
+SmithChart None Rect(top_left=(8250, 1375), bottom_right=(11375, 4500))
+   trace: PAE_contours_scaled | markers: []
+   trace: Rho_In_Fund_scaled | markers: []
+   trace: surface_samples_scaled | markers: []
+TEXT '(Gain)' Rect(top_left=(2000, -875), bottom_right=(2461, -708))
+TEXT '(Gain Compression)' Rect(top_left=(4625, -875), bottom_right=(6108, -708))
+TEXT 'Black dot is input reflection \ncoefficient with load \nselected by marker m1.' Rect(top_left=(1875, 4000), bottom_right=(3919, 4501))
+RectPlot 'Transducer Power Gain and Compression' Rect(top_left=(2250, 6125), bottom_right=(6000, 8500))
+   trace: vs(Gain, Pdel_dBm) | markers: []
+   trace: vs(Gain_at_m1,Pdel_dBm_at_m1) | markers: []
+   trace: vs(GainCompression[imag_index,real_index,::], Pdel_dBm[imag_index,real_index,::]) | markers: []
+   trace: vs(GainComp_at_m1,Pdel_dBm_at_m1) | markers: []
+   trace: vs(Gain[imag_index,real_index,::],Pdel_dBm[imag_index,real_index,::]) | markers: []
+RectPlot 'Transducer Power Gain and Compression' Rect(top_left=(-8750, -500), bottom_right=(-5000, 1875))
+   trace: vs(Gain, Pdel_dBm) | markers: []
+   trace: vs(Gain_at_MaxPAE,Pdel_dBm_at_MaxPAE) | markers: []
+   trace: vs(GainCompression[MaxImagIndexPAE,MaxRealIndexPAE,::], Pdel_dBm[MaxImagIndexPAE,MaxRealIndexPAE,::]) | markers: []
+   trace: vs(GainComp_at_MaxPAE,Pdel_dBm_at_MaxPAE) | markers: []
+   trace: vs(Gain[MaxImagIndexPAE,MaxRealIndexPAE,::],Pdel_dBm[MaxImagIndexPAE,MaxRealIndexPAE,::]) | markers: []
+RectPlot 'Transducer Power Gain and Compression' Rect(top_left=(-8750, 2875), bottom_right=(-5000, 5250))
+   trace: vs(Gain, Pdel_dBm) | markers: []
+   trace: vs(Gain_at_MaxGain,Pdel_dBm_at_MaxGain) | markers: []
+   trace: vs(GainCompression[MaxImagIndexGain,MaxRealIndexGain,::], Pdel_dBm[MaxImagIndexGain,MaxRealIndexGain,::]) | markers: []
+   trace: vs(GainComp_at_MaxGain,Pdel_dBm_at_MaxGain) | markers: []
+   trace: vs(Gain[MaxImagIndexGain,MaxRealIndexGain,::],Pdel_dBm[MaxImagIndexGain,MaxRealIndexGain,::]) | markers: []
+RectPlot 'Transducer Power Gain and Compression' Rect(top_left=(-8750, -3750), bottom_right=(-5000, -1375))
+   trace: vs(Gain, Pdel_dBm) | markers: []
+   trace: vs(Gain_at_MinGainComp,Pdel_dBm_at_MinGainComp) | markers: []
+   trace: vs(GainCompression[MinImagIndexGComp,MinRealIndexGComp,::],Pdel_dBm[MinImagIndexGComp,MinRealIndexGComp,::]) | markers: []
+   trace: vs(GainCompMin,Pdel_dBm_at_MinGainComp) | markers: []
+   trace: vs(Gain[MinImagIndexGComp,MinRealIndexGComp,::],Pdel_dBm[MinImagIndexGComp,MinRealIndexGComp,::]) | markers: []
+TEXT 'The loads that give the minimum gain compression,\nmaximum PAE, and maximum gain are all  \ncomputed and displayed in the boxes.  The gain and \ngain compression curves are for these particular loads.\nAs you increase the desired power delivered,\nthese optimal loads may also change, and the gain and\ngain compression curves will also change.\n\nThe gain and gain compression curves corresponding \nto the load selected by the m1 marker will only change \nif you move the m1 marker to a different load.' Rect(top_left=(6875, 5875), bottom_right=(10943, 7712))
+TEXT 'Data Display:           @DDS_File_Name\nDataset Date/Time:  @Default_Dataset_Modified_Date  @Default_Dataset_Modified_Time \nDataset:                   @Default_Dataset_Name' Rect(top_left=(6750, 8375), bottom_right=(13406, 8932))
+RectPlot None Rect(top_left=(12500, -2625), bottom_right=(16250, 625))
+   trace: vs(imag(Load_Zs_Where_Desired_Power_Not_Satisfied),real(Load_Zs_Where_Desired_Power_Not_Satisfied)) | markers: []
+   trace: vs(imag(GainComp_contours_Z),real(GainComp_contours_Z)) | markers: ['GComp_Z']
+   trace: vs(imag(Gain_contours_Z),real(Gain_contours_Z))	 | markers: ['Gain_Z']
+TEXT 'Contours of Constant Transducer Power \nGain and Gain Compression' Rect(top_left=(13000, -3000), bottom_right=(16006, -2666))
+RectPlot None Rect(top_left=(12500, 2000), bottom_right=(16250, 5250))
+   trace: vs(imag(Load_Zs_Where_Desired_Power_Not_Satisfied),real(Load_Zs_Where_Desired_Power_Not_Satisfied)) | markers: []
+   trace: vs(imag(Z_surface_samples),real(Z_surface_samples)) | markers: ['m2']
+   trace: vs(imag(Z_In_Fund),real(Z_In_Fund)) | markers: []
+   trace: vs(imag(Z_In_with_m2_load),real(Z_In_with_m2_load)) | markers: []
+   trace: vs(imag(PAE_contours_Z),real(PAE_contours_Z)) | markers: ['PAE_Z']
+TEXT 'Contours of constant PAE, simulated load \nreflection coefficients and corresponding \ninput reflection coefficients' Rect(top_left=(12750, 1500), bottom_right=(15838, 1998))
+TEXT 'Maximum \nTransducer\nPower Gain and\ncontour levels, dB:' Rect(top_left=(5375, -3750), bottom_right=(6718, -3082))
+TEXT 'Minimum Gain \nCompression and\ncontour levels, dB:' Rect(top_left=(7000, -3625), bottom_right=(8343, -3124))
+RectPlot None Rect(top_left=(4125, 4625), bottom_right=(7875, 5250))
+   trace: vs([ceiling_Pdelmax-10::0.5::MaxValue],[ceiling_Pdelmax-10::0.5::MaxValue]) | markers: ['desired_Pdel_dBm']
+TEXT 'Set desired_Pdel_dBm = \nto desired power delivered in dBm.' Rect(top_left=(4875, 3625), bottom_right=(7831, 4015))
+TEXT 'All contours are at @desired_Pdel_dBm dBm (approx.) power delivered. ' Rect(top_left=(5250, -4250), bottom_right=(14035, -3972))
+TEXT 'Maximum PAE \nand contour \nlevels, %:' Rect(top_left=(5482, 471), bottom_right=(6604, 972))
+SmithChart ' ' Rect(top_left=(2125, -3875), bottom_right=(5375, -625))
+   trace: Rhos_Where_Desired_Power_Not_Satisfied | markers: []
+   trace: Gain_contours | markers: ['G']
+   trace: GainComp_contours | markers: ['GC']
+##PAGE Equations
+TEXT 'Calculating the load impedance and reflection coefficient corresponding \nto the minimum bias current.' Rect(top_left=(5500, 375), bottom_right=(10799, 707))
+TEXT 'Conversion of the contours (which are actually curves of \ncomplex reflection coefficients that produce a constant \nPAE) to impedances' Rect(top_left=(13000, 500), bottom_right=(17163, 998))
+TEXT 'Re-scaling the contours for plotting on a\nSmith Chart with a different reference impedance' Rect(top_left=(13000, 1375), bottom_right=(16612, 1707))
+TEXT 'Z0_O is the reference impedance, set on\nthe schematic, and passed into the dataset\nusing the Harmonic Balance controller.' Rect(top_left=(9500, 875), bottom_right=(12661, 1373))
+TEXT 'imag_index and real_index are used to calculate the input impedance\nand reflection coefficient that correspond to the load reflection\ncoefficient at the m1 marker location.' Rect(top_left=(5500, 5625), bottom_right=(10540, 6123))
+TEXT 'surface_samples are the actually-simulated reflection coefficients\nfrom which the contours are generated.  real_indexs11 and \nimag_indexs11 are the swept variables in the simulation.' Rect(top_left=(12250, -1375), bottom_right=(17064, -877))
+RectPlot None Rect(top_left=(22000, -1750), bottom_right=(25750, 625))
+   trace: Interpolated_Gain | markers: []
+   trace: Interpolated_GainComp | markers: []
+TEXT 'Contour interpolation: 0 =none; 1 =Cubic Spline; 2 =B-Spline' Rect(top_left=(5750, -1750), bottom_right=(10105, -1583))
+TEXT 'Set to "linear", "cubic", or "spline".' Rect(top_left=(31375, 2875), bottom_right=(34183, 3070))
+RectPlot 'PAE versus output power, dBm' Rect(top_left=(5125, 9750), bottom_right=(8875, 12125))
+   trace: vs(PAE,Pdel_dBm) | markers: []
+   trace: Interpolated_PAE_vs_Pdel_dBm | markers: []
+RectPlot 'Gain versus output power, dBm' Rect(top_left=(9875, 9750), bottom_right=(13625, 12125))
+   trace: plot_vs(Gain, Pdel_dBm) | markers: []
+   trace: Interpolated_Gain_vs_Pdel_dBm | markers: []
+RectPlot 'Gain Compression versus output power, dBm' Rect(top_left=(14750, 9750), bottom_right=(18500, 12125))
+   trace: plot_vs(GainCompression, Pdel_dBm) | markers: []
+   trace: Interpolated_GainComp_vs_Pdel_dBm | markers: []
+TEXT 'If this variable is not equal to 0, then the \nthe gain compression will be computed\nrelative to the maximum gain point.' Rect(top_left=(26875, 4125), bottom_right=(29848, 4626))
+TEXT 'These contours are not plotted\nanywhere.' Rect(top_left=(21250, 12875), bottom_right=(23508, 13209))
+TEXT 'Equations for "Gain versus PAE" page.' Rect(top_left=(25750, 14250), bottom_right=(29462, 14472))
+##PAGE Minimum Bias Current Data
+TEXT 'At load that gives minimum bias current:' Rect(top_left=(5750, 375), bottom_right=(9327, 569))
+RectPlot 'Transducer Power Gain and Compression' Rect(top_left=(625, 625), bottom_right=(4375, 3000))
+   trace: vs(Gain, Pdel_dBm) | markers: []
+   trace: vs(Gain_at_MinCurrent,Pdel_dBm_at_MinBiasCurrent) | markers: []
+   trace: vs(GainCompression[MinImagIndexC,MinRealIndexC,::], Pdel_dBm[MinImagIndexC,MinRealIndexC,::]) | markers: []
+   trace: vs(GainComp_at_MinCurrent,Pdel_dBm_at_MinBiasCurrent) | markers: []
+   trace: vs(Gain[MinImagIndexC,MinRealIndexC,::], Pdel_dBm[MinImagIndexC,MinRealIndexC,::]) | markers: []
+##PAGE Power Delivered versus PAE
+TEXT 'Data corresponding to marker mPdel_vs_PAE:' Rect(top_left=(750, 4625), bottom_right=(4754, 4819))
+RectPlot None Rect(top_left=(5500, 1375), bottom_right=(9250, 3750))
+   trace: plot_vs(Pdel_dBm[Pavs_dBm_indx], PAE[Pavs_dBm_indx]) | markers: ['mPdel_vs_PAE']
+RectPlot None Rect(top_left=(375, 625), bottom_right=(4125, 1250))
+   trace: vs([0::sweep_size(Pavs_dBm[0,0,::])-1],Pavs_dBm[0,0,::]) | markers: ['Pavs_dBm_indx']
+TEXT 'Select desired available source power' Rect(top_left=(625, 375), bottom_right=(3862, 570))
+RectPlot 'Transducer Power Gain and Compression' Rect(top_left=(7750, 4875), bottom_right=(11500, 7250))
+   trace: vs(Gain, Pdel_dBm) | markers: []
+   trace: vs(Gain_at_mPdel_vs_PAE,Pdel_dBm_at_mPdel_vs_PAE) | markers: []
+   trace: vs(GainCompression[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,::],Pdel_dBm[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,::]) | markers: []
+   trace: vs(GainComp_at_mPdel_vs_PAE,Pdel_dBm_at_mPdel_vs_PAE) | markers: []
+   trace: vs(Gain[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,::],Pdel_dBm[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,::]) | markers: []
+SmithChart None Rect(top_left=(10375, 375), bottom_right=(14125, 4125))
+   trace: PAE_contours_at_1_Pavs | markers: []
+   trace: Pdel_dBm_contours_at_1_Pavs | markers: []
+   trace: mPdel_vs_PAE_Rho | markers: []
+TEXT 'Maximum PAE \nand contour \nlevels, %:' Rect(top_left=(14375, 125), bottom_right=(15497, 626))
+TEXT 'Reference Z0=@Z0' Rect(top_left=(9875, 4125), bottom_right=(11284, 4292))
+TEXT 'Maximum Power \nDelivered and\ncontour levels, dBm:' Rect(top_left=(14375, 2125), bottom_right=(15865, 2626))
+TEXT 'Choose desired point on power-delivered-versus-power-\nadded-efficiency curves.  Tabular data, black dot on \nSmith Chart and traces below will be updated.' Rect(top_left=(5250, 750), bottom_right=(9318, 1251))
+TEXT 'PAE and Delivered Power Contours' Rect(top_left=(10875, 125), bottom_right=(13427, 292))
+TEXT 'Source Zs at Fund, \n2nd & 3rd Harmonics' Rect(top_left=(250, 2125), bottom_right=(1813, 2459))
+TEXT 'Load Zs at 2nd & 3rd \nHarmonics (if sweeping\nZ at fundamental)' Rect(top_left=(2375, 2125), bottom_right=(4139, 2626))
+TEXT 'Contour levels are specified\non "Contours on Smith Charts\nand Impedance Plots" page.' Rect(top_left=(7875, 0), bottom_right=(10066, 501))
+RectPlot 'Power-Added Efficiency, %' Rect(top_left=(12750, 4875), bottom_right=(16500, 7250))
+   trace: vs(PAE, Pdel_dBm) | markers: []
+   trace: vs(PAE_at_mPdel_vs_PAE,Pdel_dBm_at_mPdel_vs_PAE) | markers: []
+   trace: vs(PAE[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,::],Pdel_dBm[Im_mPdel_vs_PAE_index,Re_mPdel_vs_PAE_index,::]) | markers: []
+##PAGE Gain versus PAE
+RectPlot None Rect(top_left=(-375, 1125), bottom_right=(3375, 3500))
+   trace: vs(Interpolated_Gain,Interpolated_PAE) | markers: ['mGain_vs_PAE']
+SmithChart None Rect(top_left=(4375, 500), bottom_right=(7500, 3625))
+   trace: Rhos_Where_Desired_Power_Not_Satisfied | markers: []
+   trace: Gain_contours | markers: ['m4']
+   trace: PAE_contours | markers: ['m5']
+   trace: mGain_vs_PAE_Rho | markers: []
+TEXT 'Data corresponding to marker mGain_vs_PAE:' Rect(top_left=(-375, 4875), bottom_right=(3629, 5069))
+TEXT 'Choose desired point on transducer-gain-versus-power-\nadded-efficiency curves.  Tabular data and black dot\non Smith Chart will be updated.' Rect(top_left=(-750, 500), bottom_right=(3318, 1001))
+TEXT 'PAE and Transducer Gain Contours' Rect(top_left=(4500, 250), bottom_right=(7085, 417))
+TEXT 'Maximum \nTransducer\nPower Gain and\ncontour levels, dB:' Rect(top_left=(8000, 250), bottom_right=(9343, 918))
+TEXT 'Contours and data are at @desired_Pdel_dBm dBm (approx.) power delivered. ' Rect(top_left=(-2875, -125), bottom_right=(6722, 153))
+RectPlot 'Transducer Power Gain and Compression' Rect(top_left=(-5375, 1125), bottom_right=(-1625, 3500))
+   trace: vs(Gain, Pdel_dBm) | markers: []
+   trace: vs(Gain_at_mGain_vs_PAE,Pdel_dBm_at_mGain_vs_PAE) | markers: []
+   trace: vs(GainCompression[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index,::],Pdel_dBm[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index,::]) | markers: []
+   trace: vs(GainComp_at_mGain_vs_PAE,Pdel_dBm_at_mGain_vs_PAE) | markers: []
+   trace: vs(Gain[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index,::],Pdel_dBm[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index,::]) | markers: []
+TEXT 'Contour levels \nand desired \npower delivered \nare specified on \n"Contours on \nSmith Charts\nand Impedance \nPlots" page.' Rect(top_left=(8000, 4375), bottom_right=(9209, 5711))
+RectPlot 'Power-Added Efficiency, %' Rect(top_left=(-5375, 4500), bottom_right=(-1625, 6875))
+   trace: vs(PAE, Pdel_dBm) | markers: []
+   trace: vs(PAE_at_mGain_vs_PAE,Pdel_dBm_at_mGain_vs_PAE) | markers: []
+   trace: vs(PAE[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index,::],Pdel_dBm[Im_mGain_vs_PAE_index,Re_mGain_vs_PAE_index,::]) | markers: []

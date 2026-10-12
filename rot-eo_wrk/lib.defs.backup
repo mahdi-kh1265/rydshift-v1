@@ -1,0 +1,5 @@
+INCLUDE $HPEESOF_DIR/oalibs/analog_rf.defs
+DEFINE rot#2deo_lib rot-eo_lib
+ASSIGN rot#2deo_lib libMode shared
+INCLUDE MRF300N_Level1_Rev0_DK/lib.defs
+INCLUDE dependencies/RF_Power_ADS_DesignKit_ADS2025_3p1/RF_Power_ADS_DesignKit_ADS2025_3p1/lib.defs

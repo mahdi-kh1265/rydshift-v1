@@ -1,7 +1,5 @@
 <!DOCTYPE SaveWorkspaceState>
 <SaveWorkspaceState>
-    <Windows>
-        <Schematic height="1009" view="schematic" width="1920" lib="rot-eo_lib" geom="1,0,2,220,126,1536,825,1920,1080" cell="cell_1" y1="-8" x1="-1"/>
-    </Windows>
-    <MainWindowTab tab="2"/>
+    <Windows/>
+    <MainWindowTab tab="1"/>
 </SaveWorkspaceState>

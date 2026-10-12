@@ -1,0 +1,14 @@
+[16:34:20] X@10 target Pdel=39.38 dBm  refined Pavs=2.22
+[16:34:20] X@10 start refined: ZL0=79.22-84.85j ZS0=18.92+28.69j
+[16:35:57] X@10 refined: {"start": "refined", "nfev": 58, "nsim": 58, "converged": true, "runtime_s": 97.479, "Pavs": 2.657, "Pdel": 39.38, "PAE": 63.573, "Gain": 36.723, "GC": 0.931, "Idc": 0.273} ZL=72.04-85.35j ZS=18.05+29.04j
+[16:35:57] X@10 start perturb1: ZL0=78.01-75.44j ZS0=18.07+25.22j
+[16:37:17] X@10 perturb1: {"start": "perturb1", "nfev": 58, "nsim": 58, "converged": true, "runtime_s": 79.197, "Pavs": 2.528, "Pdel": 39.38, "PAE": 63.57, "Gain": 36.852, "GC": 0.805, "Idc": 0.273} ZL=73.27-83.61j ZS=17.36+27.37j
+[16:37:17] X@10 start perturb2: ZL0=94.09-90.22j ZS0=18.19+28.45j
+[16:39:08] X@10 perturb2: {"start": "perturb2", "nfev": 77, "nsim": 77, "converged": true, "runtime_s": 111.788, "Pavs": 2.477, "Pdel": 39.38, "PAE": 63.581, "Gain": 36.904, "GC": 1.046, "Idc": 0.273} ZL=73.48-84.50j ZS=20.50+34.21j
+[16:39:08] X@10 start neighbour6MHz: ZL0=8.50-44.35j ZS0=82.33-18.86j
+[16:41:58] X@10 neighbour6MHz: {"start": "neighbour6MHz", "nfev": 110, "nsim": 110, "converged": true, "runtime_s": 169.874, "Pavs": 7.412, "Pdel": 39.38, "PAE": 63.576, "Gain": 31.968, "GC": 0.981, "Idc": 0.273} ZL=73.62-84.02j ZS=48.35-55.59j
+[16:41:58] X@10 start neighbour20MHz: ZL0=38.26+48.44j ZS0=9.37+12.96j
+[16:45:03] X@10 neighbour20MHz: {"start": "neighbour20MHz", "nfev": 120, "nsim": 120, "converged": false, "runtime_s": 184.553, "Pavs": 3.316, "Pdel": 39.38, "PAE": 63.546, "Gain": 36.064, "GC": 0.688, "Idc": 0.273} ZL=73.16-86.96j ZS=10.88+23.81j
+[16:45:03] X@10 start lowZ: ZL0=15.00+15.00j ZS0=19.00+28.70j
+[16:47:32] X@10 lowZ: {"start": "lowZ", "nfev": 120, "nsim": 110, "converged": false, "runtime_s": 149.579, "Pavs": 4.396, "Pdel": 39.38, "PAE": 20.685, "Gain": 34.984, "GC": 2.164, "Idc": 0.842} ZL=15.00+15.00j ZS=19.00+28.70j
+[16:47:32] X@10 done: 533 ADS HB evaluations

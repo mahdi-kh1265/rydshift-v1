@@ -1,0 +1,9 @@
+[20:58:21] Y@10 target 40.02 dBm; staged ZL=81.14-75.64j ZS=18.92+28.69j PAE=65.18
+[20:59:31] Y@10 refined: {"start": "refined", "nfev": 54, "nsim": 53, "converged": true, "runtime_s": 68.896, "Pavs": 3.043, "Pdel": 40.017, "PAE": 65.327, "Gain": 36.974, "GC": 0.981, "Idc": 0.307} ZL=76.07-77.55j ZS=18.74+29.59j
+[21:01:02] Y@10 perturb1: {"start": "perturb1", "nfev": 70, "nsim": 69, "converged": false, "runtime_s": 89.033, "Pavs": 3.229, "Pdel": 40.017, "PAE": 65.334, "Gain": 36.788, "GC": 0.743, "Idc": 0.307} ZL=75.37-76.49j ZS=14.93+26.19j
+[21:02:27] Y@10 perturb2: {"start": "perturb2", "nfev": 66, "nsim": 65, "converged": true, "runtime_s": 83.552, "Pavs": 3.019, "Pdel": 40.017, "PAE": 65.335, "Gain": 36.999, "GC": 1.039, "Idc": 0.307} ZL=75.08-76.95j ZS=21.77+31.45j
+[21:03:58] Y@10 neighbour6MHz: {"start": "neighbour6MHz", "nfev": 70, "nsim": 69, "converged": false, "runtime_s": 88.294, "Pavs": 6.272, "Pdel": 40.017, "PAE": 65.274, "Gain": 33.745, "GC": 1.062, "Idc": 0.308} ZL=75.96-75.45j ZS=58.13-32.01j
+[21:05:42] Y@10 neighbour20MHz: {"start": "neighbour20MHz", "nfev": 70, "nsim": 69, "converged": false, "runtime_s": 102.937, "Pavs": 3.19, "Pdel": 40.017, "PAE": 65.211, "Gain": 36.828, "GC": 0.83, "Idc": 0.308} ZL=76.71-77.31j ZS=19.52+24.02j
+[21:05:42] Y@10 OPT: ZL=75.08-76.95j ZS=21.77+31.45j PAE=65.335 Gain=37.00 GC=1.04 (perturb2)
+[21:10:19] Y@10    global load grid: 34/45 feasible; PAE>=best-1: 1  (best grid PAE 65.33)
+[21:10:24] Y@10 DESIGN: ZL=82.80-72.54j ZS=14.18+15.83j PAE=64.962 Gain=36.32 GC=0.39 Pavs=3.69; direct Pdel err opt=+0.000 design=+0.004 dB
